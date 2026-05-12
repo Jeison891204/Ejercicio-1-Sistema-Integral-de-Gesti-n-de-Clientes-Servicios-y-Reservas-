@@ -1,0 +1,16 @@
+2026-05-12 11:55:55,419 - INFO - Cliente registrado correctamente
+2026-05-12 11:55:55,419 - ERROR - Error de cliente: El nombre no puede estar vacío
+2026-05-12 11:55:55,420 - INFO - Servicio Sala creado
+2026-05-12 11:55:55,420 - INFO - Servicio Equipo creado
+2026-05-12 11:55:55,420 - ERROR - Error en reserva: La duración debe ser mayor a cero
+2026-05-12 11:55:55,420 - ERROR - Error al procesar la reserva
+2026-05-12 11:55:55,420 - ERROR - Servicio no disponible
+2026-05-12 11:55:55,420 - INFO - Última operación ejecutada correctamente
+2026-05-12 12:11:16,824 - INFO - Cliente registrado correctamente
+2026-05-12 12:11:16,825 - ERROR - Error de cliente: El nombre no puede estar vacío
+2026-05-12 12:11:16,825 - INFO - Servicio Sala creado
+2026-05-12 12:11:16,825 - INFO - Servicio Equipo creado
+2026-05-12 12:11:16,825 - ERROR - Error en reserva: La duración debe ser mayor a cero
+2026-05-12 12:11:16,825 - ERROR - Error al procesar la reserva
+2026-05-12 12:11:16,825 - ERROR - Servicio no disponible
+2026-05-12 12:11:16,826 - INFO - Última operación ejecutada correctamente
